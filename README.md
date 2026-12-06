@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://rafix.site"><img src="https://img.shields.io/badge/rafix.site-00296b?style=for-the-badge&logo=googlechrome&logoColor=ffd500" alt="Site"></a>
-  <a href="mailto:rafael@rafix.site"><img src="https://img.shields.io/badge/rafaelgcsoares08@gmail.com-00509d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:rafaelgcsoares08@gmail.com"><img src="https://img.shields.io/badge/rafaelgcsoares08@gmail.com-00509d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <a href="https://www.instagram.com/rafaelsoares.jar"><img src="https://img.shields.io/badge/Instagram-000c1f?style=for-the-badge&logo=instagram&logoColor=ffd500" alt="Instagram"></a>
 </p>
 
