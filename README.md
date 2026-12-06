@@ -69,10 +69,6 @@ Como sou eu que desenho **e** eu que programo, nada se perde entre a ideia e o s
   </tr>
 </table>
 
-### 🤝 Keep art human
-
-Uso IA para acelerar o desenvolvimento, mas a identidade visual é sempre pensada por gente: cada cor, forma e ideia nasce de uma pessoa.
-
 ---
 
 <p align="center">
