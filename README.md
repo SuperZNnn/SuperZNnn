@@ -5,13 +5,14 @@
 <h1 align="center">Oi, eu sou o Rafael 👋</h1>
 
 <p align="center">
-  Programador e designer · fundador da <a href="https://rafix.site"><b>RAFIX</b></a><br>
+  Programador e designer · <a href="https://rafix.site"><b>RAFIX</b></a><br>
   Crio identidades visuais, sites e lojas virtuais de ponta a ponta.
 </p>
 
 <p align="center">
   <a href="https://rafix.site"><img src="https://img.shields.io/badge/rafix.site-00296b?style=for-the-badge&logo=googlechrome&logoColor=ffd500" alt="Site"></a>
-  <a href="mailto:rafaelgcsoares08@gmail.com"><img src="https://img.shields.io/badge/rafaelgcsoares08@gmail.com-00509d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:rafaelgcsoares08@gmail.com"><img src="https://img.shields.io/badge/rafaelgcsoares08%40gmail.com-00509d?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/rafael-soares-35285b286/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/rafaelsoares.jar"><img src="https://img.shields.io/badge/Instagram-000c1f?style=for-the-badge&logo=instagram&logoColor=ffd500" alt="Instagram"></a>
 </p>
 
@@ -50,18 +51,26 @@ Como sou eu que desenho **e** eu que programo, nada se perde entre a ideia e o s
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <img src="./assets/projeto-pda.webp" alt="Landing page do Clube de Desbravadores Pioneiros do Advento">
+      <br><b>Pioneiros do Advento · Landing page</b>
+      <br><sub>Página animada pela rolagem: brasão que se acende, contagem regressiva para o próximo evento, cartões de apoiadores e carrossel 3D de fotos. Next.js, TypeScript, GSAP.</sub>
+      <br><a href="https://pda2027.vercel.app">Ver site ↗</a>
+    </td>
+    <td width="50%" valign="top">
       <img src="./assets/projeto-paulo-ecommerce.webp" alt="Loja virtual da Paulo Construções">
       <br><b>Paulo Construções · E-commerce</b>
       <br><sub>Loja de materiais de construção com busca por código de barras, carrinho e confirmação de estoque e frete pela loja. Next.js, TypeScript, PostgreSQL, Prisma.</sub>
       <br><a href="https://www.pauloconstrucoes.com.br/">Ver site ↗</a>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <img src="./assets/projeto-paulo-identidade.webp" alt="Identidade para o Instagram da Paulo Construções">
       <br><b>Paulo Construções · Identidade</b>
       <br><sub>Linha visual do Instagram: avatar, posts, stories, modelos editáveis e a campanha de Black Friday.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <img src="./assets/projeto-mission-trip.webp" alt="Artes da Mission Trip 2026">
       <br><b>Mission Trip 2026</b>
       <br><sub>Mais de 80 peças para a viagem missionária: stories, cronogramas, crachás, placas, arte de porta e telas para os cultos.</sub>
